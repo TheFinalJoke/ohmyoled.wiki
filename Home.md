@@ -5,5 +5,13 @@
 ### Main Features:
 * Complete Modular json configuration. 
 * Binary built to help with configuration
+* Different Apis for information!
+* Runs in docker container, for easy deployment
+
+### Current Information you can configure
+* Time 
+* Sports (Limited) 
+* Stock Information
+* Weather
 
 
