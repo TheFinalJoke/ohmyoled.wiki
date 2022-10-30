@@ -14,4 +14,27 @@
 * Stock Information
 * Weather
 
+# Time
+No configuration is needed, this uses the system time.
 
+# Sports
+1. Sportsipy 
+* Free
+> https://github.com/roclark/sportsipy
+
+2. APISports
+* Semi Free
+> https://api-sports.io/
+
+# Stock
+1. Finnhub
+* Free
+> https://finnhub.io/
+
+# Weather 
+1. Openweather
+* Free
+> https://openweathermap.org/
+2. National Weather Service 
+* Free, No API required
+> https://www.weather.gov/
