@@ -10,7 +10,7 @@
 
 ### Current Information you can configure
 * Time 
-* Sports (Limited) 
+* Sports (Very Limited, Apis don't work. Will try an support a free tier, but might now happen. For Now disable it) 
 * Stock Information
 * Weather
 
